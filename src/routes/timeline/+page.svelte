@@ -148,7 +148,7 @@
 		const catOf = id => CAT_OF[id] || null;
 		const CLUBS = {
 		  laserframes: {
-		    en:'LaserFrames Cine Club', zh:'雷射視盤',
+		    en:'Media Afterlife', zh:'媒體來生',
 		    img:'/fp5icon/F_Club_LaserFrames.jpg',
 		    desc:[
 		      'In the form of a private cine club, visitors register for an FP private club membership to join discussion and media sharing events. They may join by season to participate in all events.',
@@ -156,7 +156,7 @@
 		    ]
 		  },
 		  clubma: {
-		    en:'Club-MA', zh:'媒體考古',
+		    en:'Club-MA', zh:'媒體考古：研習與創作',
 		    img:'/fp5icon/F_Club_MA.jpg',
 		    desc:[
 		      'Club Media Archaeology proceeds in 3 phases: (1) lectures as tale-telling; (2) workshops with research and an introspective look at one\'s own artistic journeys; (3) a group exhibition of two-year learning. Each phase has 3–4 three-hour meetings. Members may join one, two, or all three phases.',
@@ -983,7 +983,7 @@
       <div class="top">
         <div class="icon"><svg><use href="#ic-crt"/></svg></div>
         <div>
-          <h3>LaserFrames Cine Club · 雷射視盤</h3>
+          <h3>Media Afterlife · 媒體來生</h3>
           <div class="short">Private cine club — 幾部 CRT 電視同步播同一畫面，觀眾散落空間各角</div>
         </div>
       </div>
@@ -1053,7 +1053,7 @@
       <div class="top">
         <div class="icon"><svg><use href="#ic-cassette"/></svg></div>
         <div>
-          <h3>Club-MA 媒體考古</h3>
+          <h3>Club-MA 媒體考古：研習與創作</h3>
           <div class="short">Club Media Archaeology — 三個 phase 加 pop-up 展，由此入</div>
         </div>
       </div>

@@ -286,17 +286,17 @@
 		<p class="mt-2 text-gray-600">Clubs we are forming.</p>
 
 		<div class="mt-6 border border-gray-300 rounded-lg p-5 bg-white">
-			<img src="/fp5icon/F_Club_LaserFrames.jpg" alt="LaserFrames Cine Club" class="w-full max-w-sm rounded-lg bg-[#f6f3ec]" />
-			<h3 class="text-xl font-medium mt-4">LaserFrames Cine Club</h3>
+			<img src="/fp5icon/F_Club_LaserFrames.jpg" alt="Media Afterlife 媒體來生" class="w-full max-w-sm rounded-lg bg-[#f6f3ec]" />
+			<h3 class="text-xl font-medium mt-4">Media Afterlife <span class="text-gray-500 font-normal">媒體來生</span></h3>
 			<p class="mt-3">In the form of a private cine club, visitors will register for an FP private club membership (see documents of our findings by research) to join the discussion and media sharing events. They may join by season to participate in all events.</p>
 			<p class="mt-3">
-				<a class="underline" href="/timeline#laserframes">LaserFrames on the programme map</a>
+				<a class="underline" href="/timeline#laserframes">Media Afterlife on the programme map</a>
 			</p>
 		</div>
 
 		<div class="mt-4 border border-gray-300 rounded-lg p-5 bg-white">
 			<img src="/fp5icon/F_Club_MA.jpg" alt="Club Media Archaeology" class="w-full max-w-sm rounded-lg bg-[#f6f3ec]" />
-			<h3 class="text-xl font-medium mt-4">CLUB-MA</h3>
+			<h3 class="text-xl font-medium mt-4">Club-MA <span class="text-gray-500 font-normal">媒體考古：研習與創作</span></h3>
 			<p class="mt-3">Club Media Archaeology is another club within FP5.0. The program will proceed in 3 phases: (1) lectures on media archaeology in the form of tale-telling; (2) workshop with research activities and introspective look of one’s own artistic journeys; and (3) a group exhibition to spotlight our 2-year learning. Each phase will have 3–4 3-hour meetings. Club members may decide to join one or two or all three phases. Club-MA will be run by Linda Lai.</p>
 			<p class="mt-3">
 				<a class="underline" href="/timeline#club-ma">Club-MA on the programme map</a>

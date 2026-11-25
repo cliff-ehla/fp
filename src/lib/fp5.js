@@ -96,8 +96,8 @@ export const FP5_CATEGORIES = [
 ];
 
 export const FP5_CLUBS = [
-	{ id: 'laserframes', en: 'LaserFrames Cine Club', zh: '雷射視盤' },
-	{ id: 'clubma', en: 'Club-MA', zh: '媒體考古' }
+	{ id: 'laserframes', en: 'Media Afterlife', zh: '媒體來生' },
+	{ id: 'clubma', en: 'Club-MA', zh: '媒體考古：研習與創作' }
 ];
 
 export const FP5_CAT_OF = {
