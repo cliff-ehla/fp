@@ -71,7 +71,7 @@
 		  S:  {name:'NG Sing-yiu Stanley 伍昇耀', init:'S', photo:CDN+'Stan_Ng_profile_image_026a672b60.jpg'},
 		  HC: {name:'LAU Ho-chi 劉浩知', init:'HC',         photo:CDN+'Lau_Hochi_profile_1_8e5de784b5.jpg'},
 		  HG: {name:'Hugo Yeung 楊鳴謙', init:'HG',         photo:CDN+'2015/07/Profile_BW_RGB-300dpi.jpg'},
-		  MF: {name:'May Fung 馮美華', init:'馮'},
+		  MF: {name:'May Fung 馮美華', init:'馮', photo:'/fp5icon/mayfung.jpg'},
 		  JL: {name:'Jen Lee', init:'JL'},
 		  FP: {name:'FP 集體', init:'FP', photo:'https://floatingprojectscollective.net/fp-icon.png'}
 		};

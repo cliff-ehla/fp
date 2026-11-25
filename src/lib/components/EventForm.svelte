@@ -27,9 +27,13 @@
 
     // Collections data
     let dbCategories = [];
+    let dbAuthors = [];
+    let dbPosts = [];
 
     // Selected relationships
     let selectedCategoryArray = [];
+    let selectedArtists = [];
+    let selectedReviews = [];
 
     function editorAction(node) {
         import('quill').then(({ default: Quill }) => {
@@ -81,11 +85,21 @@
 
     async function loadDropdownData() {
         try {
-            const catsSnap = await getDocs(collection(db, 'categories'));
+            const [catsSnap, authorsSnap, postsSnap] = await Promise.all([
+                getDocs(collection(db, 'categories')),
+                getDocs(collection(db, 'authors')),
+                getDocs(collection(db, 'posts'))
+            ]);
             dbCategories = catsSnap.docs.map(doc => ({ id: doc.id, ...doc.data() }));
+            dbAuthors = authorsSnap.docs.map(doc => ({ id: doc.id, ...doc.data() }));
+            dbPosts = postsSnap.docs.map(doc => ({ id: doc.id, ...doc.data() }));
         } catch (error) {
             console.error("Error loading dropdown data:", error);
         }
+    }
+
+    function relationId(item) {
+        return typeof item === 'object' ? String(item.id || item._id || '') : String(item);
     }
 
     function asDateInput(value) {
@@ -135,6 +149,8 @@
                 } else if (data.category && (data.category.id || data.category._id || typeof data.category === 'string')) {
                     selectedCategoryArray = [typeof data.category === 'object' ? String(data.category.id || data.category._id) : String(data.category)];
                 }
+                selectedArtists = (data.artists || []).map(relationId).filter(Boolean);
+                selectedReviews = (data.reviews || []).map(relationId).filter(Boolean);
 
                 if (quill) {
                     quill.clipboard.dangerouslyPasteHTML(content);
@@ -178,6 +194,24 @@
             }).filter(Boolean);
             const category = categories.length > 0 ? categories[0] : null;
 
+            const artists = selectedArtists.map(id => {
+                const a = dbAuthors.find(x => x.id === id);
+                return a ? { id: a.id, name: a.name || '', slug: a.slug || '', image: typeof a.image === 'string' ? a.image : '' } : null;
+            }).filter(Boolean);
+
+            const reviews = selectedReviews.map(id => {
+                const p = dbPosts.find(x => x.id === id);
+                if (!p) return null;
+                const image = p.mainImage || (typeof p.image === 'string' ? p.image : '');
+                return {
+                    id: p.id,
+                    title: p.title || '',
+                    slug: p.slug || '',
+                    mainImage: image,
+                    wp_thumb_url: p.wp_thumb_url || ''
+                };
+            }).filter(Boolean);
+
             const eventData = {
                 title: title.trim(),
                 slug: slug.trim(),
@@ -192,7 +226,10 @@
                 location: location.trim(),
                 updatedAt: serverTimestamp(),
                 category,
-                categories
+                categories,
+                artists,
+                artist_slugs: artists.map(a => a.slug).filter(Boolean),
+                reviews
             };
 
             if (eventId) {
@@ -303,6 +340,18 @@
                         required
                         options={dbCategories.map(c => ({ id: c.id, label: c.name || c.slug }))}
                         bind:selectedIds={selectedCategoryArray}
+                    />
+
+                    <RelationSelect
+                        label="related readings"
+                        options={dbPosts.map(p => ({ id: p.id, label: p.title || p.slug }))}
+                        bind:selectedIds={selectedReviews}
+                    />
+
+                    <RelationSelect
+                        label="artists in this event"
+                        options={dbAuthors.map(a => ({ id: a.id, label: a.name || a.slug }))}
+                        bind:selectedIds={selectedArtists}
                     />
                 </div>
             </div>

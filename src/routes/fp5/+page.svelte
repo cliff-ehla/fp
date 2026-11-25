@@ -37,8 +37,12 @@
 </script>
 
 <svelte:head>
-	<title>FP5.0 — Floating Projects 2026–2029</title>
-	<meta name="description" content="Floating Projects 2026–2029: A Learning Centre, A Hub for Experiments. Six keywords, programmes, and the clubs now forming." />
+	<title>FP5.0 — A Learning Centre, A Hub for Experiments</title>
+	<meta name="description" content="Floating Projects 2026–2029. Six keywords — commoning, co-individuation, contributive economics, reactivation, media archaeology, and data culture — and the programmes and clubs now forming." />
+	<meta property="og:title" content="FP5.0 — A Learning Centre, A Hub for Experiments" />
+	<meta property="og:description" content="Floating Projects 2026–2029. Six keywords — commoning, co-individuation, contributive economics, reactivation, media archaeology, and data culture — and the programmes and clubs now forming." />
+	<meta property="og:url" content="https://floatingprojectscollective.net/fp5" />
+	<meta property="og:type" content="website" />
 </svelte:head>
 
 <article class="mx-auto max-w-screen-md px-4 py-10 text-gray-800 leading-relaxed">
