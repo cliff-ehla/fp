@@ -159,6 +159,26 @@
                         </a>
                     </div>
                 </div>
+
+                <div class="bg-white p-6 rounded-lg shadow-sm border border-gray-200">
+                    <h2 class="text-xl font-semibold mb-4">Authors</h2>
+                    <p class="text-gray-600 mb-6">Add or edit authors for posts, events and the collective roster.</p>
+                    <div class="flex gap-4">
+                        <a href="/admin/authors" class="bg-blue-600 text-white px-4 py-2 rounded-md hover:bg-blue-700 inline-block">
+                            Manage authors
+                        </a>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-lg shadow-sm border border-gray-200">
+                    <h2 class="text-xl font-semibold mb-4">Tags</h2>
+                    <p class="text-gray-600 mb-6">Add or edit tags used on posts and events.</p>
+                    <div class="flex gap-4">
+                        <a href="/admin/tags" class="bg-blue-600 text-white px-4 py-2 rounded-md hover:bg-blue-700 inline-block">
+                            Manage tags
+                        </a>
+                    </div>
+                </div>
             </div>
         </div>
     {/if}

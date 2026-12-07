@@ -352,6 +352,7 @@
                         label="artists in this event"
                         options={dbAuthors.map(a => ({ id: a.id, label: a.name || a.slug }))}
                         bind:selectedIds={selectedArtists}
+                        addUrl="/admin/authors"
                     />
                 </div>
             </div>

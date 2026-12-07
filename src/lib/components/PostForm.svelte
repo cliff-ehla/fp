@@ -287,13 +287,15 @@
                     <RelationSelect 
                         label="authors" 
                         options={dbAuthors.map(a => ({ id: a.id, label: a.name }))} 
-                        bind:selectedIds={selectedAuthors} 
+                        bind:selectedIds={selectedAuthors}
+                        addUrl="/admin/authors"
                     />
 
                     <RelationSelect 
                         label="tags" 
                         options={dbTags.map(t => ({ id: t.id, label: t.name || t.slug }))} 
-                        bind:selectedIds={selectedTags} 
+                        bind:selectedIds={selectedTags}
+                        addUrl="/admin/tags"
                     />
 
                     <RelationSelect 
