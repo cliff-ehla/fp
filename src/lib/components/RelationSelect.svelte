@@ -92,7 +92,7 @@
     <label class="block text-xs font-bold text-gray-400 uppercase mb-2 flex items-center gap-2">
         {label}{#if required}<span class="text-red-400 ml-1">*</span>{/if} {#if selectedIds.length > 0}({selectedIds.length}){/if}
         {#if addUrl}
-            <a href={addUrl} target="_blank" rel="noopener" class="ml-auto normal-case font-normal text-[#7b79ff] hover:text-[#9b99ff] text-xs" title="Add a new {label} in a new tab">+ Add new</a>
+            <a href={addUrl} target="_blank" rel="noopener noreferrer" class="ml-auto normal-case font-normal text-[#7b79ff] hover:text-[#9b99ff] text-xs" title="Add a new {label} in a new tab">+ Add new</a>
         {/if}
     </label>
     
